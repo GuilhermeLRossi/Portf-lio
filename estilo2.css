@@ -1,0 +1,54 @@
+header {
+    background-color: var(--cor-header);
+    padding-bottom: 40px;
+    border-bottom: 5px solid black;
+}
+
+h1 {
+    font-size: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: var(--cor-texto);
+    margin-left: 30px;
+    margin-top: 30px;
+}
+
+p {
+    font-size: 30px;
+    margin-left: 30px;
+    margin-top: 10px;
+    color: var(--cor-texto);
+}
+
+* {
+    margin: 0%;
+}
+
+body {
+    background-color: var(--cor-fundo)
+}
+
+.cabecalho {
+    background-color: white;
+    border: 3px solid black;
+    padding: 10px 40px;
+    border-radius: 15px;
+    text-decoration: none;
+}
+
+main {
+    display: flex;
+}
+
+.img1 {
+    border: 3px solid black;
+}
+
+.desc2 {
+    padding-top: 330px;
+}
+
+:root {
+    --cor-fundo: darkred;
+    --cor-texto: white;
+    --cor-header: red;
+}
